@@ -1,0 +1,51 @@
+body{
+    justify-content: center;
+    align-items: center;
+    background-color: azure;
+    height: 7px;
+    justify-items: center;
+}
+h1{
+    color: blue;
+}
+.card{
+    background-color: whitesmoke;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px;
+    width: 350px;
+    text-align: center;
+}
+input{
+    padding: 10px;
+    margin: 10px;
+}
+button{
+    padding: 15px;
+    padding-bottom: 30px;
+    height: 10px;
+    background-color: rgb(28, 68, 245);
+    border: 0000;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration-color: azure;
+    width: 100%;
+    color: white;
+}
+p{
+    margin-top: 10px;
+    border: 5px;
+}
+.abc{
+    color: blue;
+}
+.def{
+    background-color: rgb(125, 201, 10);
+    width:50% ;
+    color:white;
+}
+input{
+    width:90%;
+    height: 5px;
+    margin: 10px;
+}
